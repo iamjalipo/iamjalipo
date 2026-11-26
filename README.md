@@ -17,6 +17,7 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Django vs Node.js: Which Backend Fits Your Startup?](https://radicaldevs.tech/isi/django-vs-nodejs-startup-backend/)
 - [كم تكلفة تطوير تطبيق جوال في السعودية والإمارات 2027؟ جدول الأسعار والمدة](https://radicaldevs.tech/isi/mobile-app-cost-saudi-uae/)
 - [هزینه طراحی سایت اختصاصی در ۱۴۰۵: جدول قیمت و زمان‌بندی](https://radicaldevs.tech/isi/website-design-cost-iran/)
 - [How Much Does a Custom Web App Cost in 2027? Price Ranges by Feature](https://radicaldevs.tech/isi/custom-web-app-cost/)
