@@ -17,6 +17,7 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [راهنمای کامل Web Development: فرآیند، استک فنی و برآورد هزینه](https://radicaldevs.tech/isi/complete-guide-to-web-development/)
 - [Django vs Node.js: Which Backend Fits Your Startup?](https://radicaldevs.tech/isi/django-vs-nodejs-startup-backend/)
 - [كم تكلفة تطوير تطبيق جوال في السعودية والإمارات 2027؟ جدول الأسعار والمدة](https://radicaldevs.tech/isi/mobile-app-cost-saudi-uae/)
 - [هزینه طراحی سایت اختصاصی در ۱۴۰۵: جدول قیمت و زمان‌بندی](https://radicaldevs.tech/isi/website-design-cost-iran/)
