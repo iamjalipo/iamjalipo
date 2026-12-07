@@ -17,11 +17,11 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Add AI Chatbot to Website: Cost, Stack and Timeline](https://radicaldevs.tech/isi/add-ai-chatbot-to-website-cost-stack-timeline/)
 - [ادمین هوشمند اینستاگرام؛ معماری فنی پاسخ خودکار دایرکت و لیدسازی](https://radicaldevs.tech/isi/instagram-ai-admin-architecture/)
 - [Web Development Guide: From Brief to Production](https://radicaldevs.tech/isi/web-development-guide-brief-to-production/)
 - [تصميم تطبيق عربي RTL: الدليل الهندسي للواجهات ثنائية اللغة](https://radicaldevs.tech/isi/arabic-rtl-mobile-app-design-guide/)
 - [AI Instagram DM Automation: Production Architecture](https://radicaldevs.tech/isi/ai-instagram-dm-automation-architecture/)
-- [راهنمای کامل Web Development: فرآیند، استک فنی و برآورد هزینه](https://radicaldevs.tech/isi/complete-guide-to-web-development/)
 <!-- BLOG-POST-LIST:END -->
 
 
