@@ -17,11 +17,11 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Hire Remote Development Team: 7-Step Vetting Guide](https://radicaldevs.tech/isi/hire-remote-development-team-vetting-guide/)
 - [شات بوت واتساب بالذكاء الاصطناعي: التكلفة وحالات الاستخدام](https://radicaldevs.tech/isi/ai-whatsapp-chatbot-cost-use-cases/)
 - [Add AI Chatbot to Website: Cost, Stack and Timeline](https://radicaldevs.tech/isi/add-ai-chatbot-to-website-cost-stack-timeline/)
 - [ادمین هوشمند اینستاگرام؛ معماری فنی پاسخ خودکار دایرکت و لیدسازی](https://radicaldevs.tech/isi/instagram-ai-admin-architecture/)
 - [Web Development Guide: From Brief to Production](https://radicaldevs.tech/isi/web-development-guide-brief-to-production/)
-- [تصميم تطبيق عربي RTL: الدليل الهندسي للواجهات ثنائية اللغة](https://radicaldevs.tech/isi/arabic-rtl-mobile-app-design-guide/)
 <!-- BLOG-POST-LIST:END -->
 
 
