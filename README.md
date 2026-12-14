@@ -17,11 +17,11 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [RAG vs Fine Tuning: Architecture and Cost Decision Guide](https://radicaldevs.tech/isi/rag-vs-fine-tuning-architecture-cost/)
 - [جنگو یا نود جی اس؟ مقایسه فنی و هزینه ساخت بک‌اند استارتاپ](https://radicaldevs.tech/isi/django-vs-nodejs-startup-backend-2/)
 - [Hire Remote Development Team: 7-Step Vetting Guide](https://radicaldevs.tech/isi/hire-remote-development-team-vetting-guide/)
 - [شات بوت واتساب بالذكاء الاصطناعي: التكلفة وحالات الاستخدام](https://radicaldevs.tech/isi/ai-whatsapp-chatbot-cost-use-cases/)
 - [Add AI Chatbot to Website: Cost, Stack and Timeline](https://radicaldevs.tech/isi/add-ai-chatbot-to-website-cost-stack-timeline/)
-- [ادمین هوشمند اینستاگرام؛ معماری فنی پاسخ خودکار دایرکت و لیدسازی](https://radicaldevs.tech/isi/instagram-ai-admin-architecture/)
 <!-- BLOG-POST-LIST:END -->
 
 
