@@ -86,11 +86,11 @@ class Jalipo:
 ## <img src="https://raw.githubusercontent.com/iamjalipo/iamjalipo/main/assets/coffee.svg" width="28" /> Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [راهنمای کامل Mobile App Development؛ فرآیند، استک و هزینه واقعی](https://radicaldevs.tech/isi/complete-guide-mobile-app-development/)
 - [MVP Development Process: 8-Week Launch Plan](https://radicaldevs.tech/isi/mvp-development-process-8-week-plan/)
 - [متجر الكتروني ام تطبيق؛ أيهما تختار لتجارتك في الخليج 2027؟](https://radicaldevs.tech/isi/ecommerce-website-vs-mobile-app/)
 - [RAG vs Fine Tuning: Architecture and Cost Decision Guide](https://radicaldevs.tech/isi/rag-vs-fine-tuning-architecture-cost/)
 - [جنگو یا نود جی اس؟ مقایسه فنی و هزینه ساخت بک‌اند استارتاپ](https://radicaldevs.tech/isi/django-vs-nodejs-startup-backend-2/)
-- [Hire Remote Development Team: 7-Step Vetting Guide](https://radicaldevs.tech/isi/hire-remote-development-team-vetting-guide/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More posts on radicaldevs.tech](https://radicaldevs.tech/iamjalipo/)
