@@ -68,6 +68,19 @@ class Jalipo:
   <img src="https://streak-stats.demolab.com?user=iamjalipo&theme=tokyonight&hide_border=true" />
 </p>
 
+## 🎮 Bonus level: Jalipo Runner
+
+<p align="center">
+  <a href="https://iamjalipo.github.io/iamjalipo/">
+    <img src="https://raw.githubusercontent.com/iamjalipo/iamjalipo/main/assets/runner.svg" width="100%" alt="Jalipo Runner: click to play" />
+  </a>
+</p>
+
+<p align="center">
+  An endless pixel runner. Jump over bugs, duck under drones, grab stars, and beat your high score.<br/>
+  It keeps working offline after your first visit. <b><a href="https://iamjalipo.github.io/iamjalipo/">▶ Play it here</a></b>
+</p>
+
 <img src="https://raw.githubusercontent.com/iamjalipo/iamjalipo/main/assets/divider.svg" width="100%" />
 
 ## <img src="https://raw.githubusercontent.com/iamjalipo/iamjalipo/main/assets/coffee.svg" width="28" /> Latest blog posts
